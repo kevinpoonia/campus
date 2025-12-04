@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>ATS Resume Builder – CampusCareer Connect</title>
+  <meta name="description" content="Build ATS-friendly resumes with multiple templates for Indian and global jobs. Single-column, keyword-optimised, recruiter-approved formats." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="geo.region" content="IN" />
+  <meta name="geo.placename" content="India" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "ATS Resume Builder – CampusCareer Connect",
+    "description": "Online resume builder with ATS-friendly templates for internships, full-time jobs and global applications."
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="nav-left">
+      <div class="logo-circle">CC</div>
+      <div>
+        <div class="brand-text-title">CampusCareer Connect</div>
+        <div class="brand-text-sub">ATS Resumes • Internships • LOR</div>
+      </div>
+    </div>
+    <nav class="nav-links" aria-label="Primary navigation">
+  <a href="index.html">Home</a>
+  <a href="index.html#apply">Apply</a>
+  <a href="resume.html" class="active">ATS Resumes</a>
+  <a href="portfolio.html">Portfolio Websites</a>
+  <a href="blog.html">Blog</a>
+</nav>
+
+    <div class="nav-actions">
+      <button class="btn-outline" onclick="window.location.href='index.html#apply'">
+        Get internship
+      </button>
+      <button class="btn" onclick="window.print()">
+        Print / Save PDF
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <div class="badge">
+        <span class="badge-dot"></span>
+        100% ATS-friendly • Single-column • Recruiter-tested
+      </div>
+      <h1>ATS Resume Builder for Indian & Global Jobs</h1>
+      <p class="hero-sub">
+        Choose a template, fill your details and export your resume in a layout that works with Applicant Tracking Systems.
+        No icons, no graphics, no tables – just clean, keyword-rich content.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="resume-layout">
+        <!-- Templates + form -->
+        <div class="card">
+          <h3>Step 1: Choose your ATS template</h3>
+          <p class="card-sub">
+            All templates are single-column, text-first and optimised for scanning by common ATS tools used in India, the US and Europe.
+          </p>
+
+          <div class="resume-templates-grid" id="resumeTemplates">
+            <div class="resume-template-card active" data-template="modern">
+              <h4>Modern ATS</h4>
+              <p>Clean headings, subtle lines, perfect for tech roles and product companies.</p>
+            </div>
+            <div class="resume-template-card" data-template="minimal">
+              <h4>Minimal Freshers</h4>
+              <p>Simple layout for fresher / internship applications and campus placements.</p>
+            </div>
+            <div class="resume-template-card" data-template="compact">
+              <h4>Compact 1-Page</h4>
+              <p>Fits neatly into a single page for experienced or multi-internship profiles.</p>
+            </div>
+            <div class="resume-template-card" data-template="tech">
+              <h4>Tech Projects Focus</h4>
+              <p>Highlights projects, tech stack and GitHub for software / data roles.</p>
+            </div>
+          </div>
+
+          <hr style="margin:1rem 0;border:none;border-top:1px solid #e5e7eb;" />
+
+          <h3>Step 2: Fill your information</h3>
+
+          <form id="resumeForm">
+            <div class="form-group">
+              <label for="rbName">Full name</label>
+              <input type="text" id="rbName" placeholder="Your full name" />
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rbTitle">Headline / Title</label>
+                <input type="text" id="rbTitle" placeholder="e.g., Full Stack Developer Intern" />
+              </div>
+              <div class="form-group">
+                <label for="rbLocation">Location</label>
+                <input type="text" id="rbLocation" placeholder="City, Country" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="rbEmail">Email</label>
+                <input type="email" id="rbEmail" placeholder="you@example.com" />
+              </div>
+              <div class="form-group">
+                <label for="rbPhone">Phone</label>
+                <input type="tel" id="rbPhone" placeholder="+91-XXXXXXXXXX" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="rbLinks">Links (LinkedIn, GitHub, Portfolio)</label>
+              <input type="text" id="rbLinks" placeholder="LinkedIn | GitHub | Portfolio" />
+            </div>
+
+            <div class="form-group">
+              <label for="rbSummary">Professional Summary</label>
+              <textarea id="rbSummary" placeholder="2–4 lines summarising your skills, experience and what you are looking for."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="rbEducation">Education (ATS tips: write degree, college, location, year)</label>
+              <textarea id="rbEducation" placeholder="B.Tech in CSE, XYZ University, 2026 | CGPA: 8.1/10
+12th – 92%, ABC School, 2022
+10th – 90%, ABC School, 2020"></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="rbExperience">Experience / Internships (use bullet points with action verbs)</label>
+              <textarea id="rbExperience" placeholder="Full Stack Intern, Company Name, Dates
+• Built X using Y which improved Z by 20%.
+• Collaborated with A, B to deliver C before deadline."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="rbProjects">Projects (ATS-friendly: mention stack, impact, GitHub link)</label>
+              <textarea id="rbProjects" placeholder="Project Name – Tech stack
+• Description line 1 with numbers.
+• Description line 2 (include GitHub / live link)."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label for="rbSkills">Skills (comma separated, with keywords)</label>
+              <input type="text" id="rbSkills" placeholder="Java, Spring Boot, MySQL, REST APIs, AWS, Data Structures" />
+              <p class="helper-text">
+                Tip: Use keywords from job descriptions – this improves ATS matching.
+              </p>
+            </div>
+
+            <div class="form-group">
+              <label for="rbExtras">Certifications / Achievements</label>
+              <textarea id="rbExtras" placeholder="Certifications, hackathons, online courses, awards, clubs, positions of responsibility, etc."></textarea>
+            </div>
+
+            <div class="form-row">
+              <button class="btn" type="button" onclick="updateResumePreview()">Update preview</button>
+              <button class="btn-outline" type="button" onclick="window.print()">Print / Save as PDF</button>
+            </div>
+          </form>
+        </div>
+
+        <!-- Preview + ATS tips -->
+        <div class="card">
+          <h3>Step 3: Preview your ATS resume</h3>
+          <p class="card-sub">
+            Single-column, left-aligned text, no images or icons. Exactly what most ATS systems can parse reliably.
+          </p>
+
+          <div class="resume-preview-wrapper" id="resumePreviewWrapper">
+            <div id="resumePreview" class="resume-preview resume-template-modern">
+              <!-- JS fills content -->
+            </div>
+          </div>
+
+          <div style="margin-top:1rem;">
+            <h4 style="font-size:0.9rem;margin-bottom:0.35rem;">Quick ATS checklist</h4>
+            <ul style="font-size:0.78rem;color:#4b5563;list-style:disc;padding-left:1.1rem;">
+              <li>Use a single-column layout with clear section headings.</li>
+              <li>Avoid tables, icons, text boxes and images.</li>
+              <li>Use standard fonts and simple bullet points.</li>
+              <li>Mention skills and tools using exact keywords from job description.</li>
+              <li>Export as PDF from your browser (Print → Save as PDF).</li>
+            </ul>
+            <p class="helper-text" style="margin-top:0.4rem;">
+              Want more tips? Read our guides on <a href="blog.html">ATS resumes and gap filling</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>© <span id="year"></span> CampusCareer Connect. ATS resume builder.</div>
+    <div>Built for Indian students, global-ready.</div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  const templatesContainer = document.getElementById('resumeTemplates');
+  let currentTemplate = 'modern';
+
+  templatesContainer.addEventListener('click', (e) => {
+    const card = e.target.closest('.resume-template-card');
+    if (!card) return;
+    currentTemplate = card.dataset.template;
+    templatesContainer.querySelectorAll('.resume-template-card').forEach(c => c.classList.remove('active'));
+    card.classList.add('active');
+    updateResumePreview();
+  });
+
+  function escapeHtml(unsafe) {
+    return String(unsafe)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;');
+  }
+
+  function updateResumePreview() {
+    const name = document.getElementById('rbName').value || 'Your Name';
+    const title = document.getElementById('rbTitle').value || 'Your Role / Headline';
+    const location = document.getElementById('rbLocation').value || 'City, Country';
+    const email = document.getElementById('rbEmail').value || 'you@example.com';
+    const phone = document.getElementById('rbPhone').value || '+91-XXXXXXXXXX';
+    const links = document.getElementById('rbLinks').value || 'LinkedIn | GitHub | Portfolio';
+
+    const summary = document.getElementById('rbSummary').value || 'Short, focused summary about your skills, experience and the kind of role you are seeking.';
+    const education = document.getElementById('rbEducation').value || 'B.Tech / Degree • College / University • Year of passing • CGPA/Percentage';
+    const experience = document.getElementById('rbExperience').value || 'Mention your key internships / roles using bullet points with numbers.';
+    const projects = document.getElementById('rbProjects').value || 'Highlight 2–3 projects with tech stack and measurable impact.';
+    const skillsRaw = document.getElementById('rbSkills').value || 'C, C++, Python, HTML, CSS, JavaScript';
+    const extras = document.getElementById('rbExtras').value || 'Certificates, achievements, hackathons, clubs, leadership roles, etc.';
+
+    const skills = skillsRaw.split(',').map(s => s.trim()).filter(Boolean);
+
+    const preview = document.getElementById('resumePreview');
+    preview.className = 'resume-preview resume-template-' + currentTemplate;
+
+    let summaryTitle = 'Summary';
+    let experienceTitle = 'Experience';
+    let projectsTitle = 'Projects';
+    if (currentTemplate === 'tech') {
+      projectsTitle = 'Technical Projects';
+    }
+    if (currentTemplate === 'minimal') {
+      summaryTitle = 'Profile';
+    }
+
+    preview.innerHTML = `
+      <div class="resume-header">
+        <div class="resume-name">${escapeHtml(name)}</div>
+        <div class="resume-meta">
+          ${escapeHtml(title)} · ${escapeHtml(location)} · ${escapeHtml(email)} · ${escapeHtml(phone)}<br>
+          ${escapeHtml(links)}
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">${summaryTitle}</div>
+        <div class="resume-section-content">
+          ${escapeHtml(summary).replace(/\n/g, '<br>')}
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Education</div>
+        <div class="resume-section-content">
+          ${escapeHtml(education).replace(/\n/g, '<br>')}
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">${experienceTitle}</div>
+        <div class="resume-section-content">
+          ${escapeHtml(experience).replace(/\n/g, '<br>')}
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">${projectsTitle}</div>
+        <div class="resume-section-content">
+          ${escapeHtml(projects).replace(/\n/g, '<br>')}
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Skills</div>
+        <div class="resume-section-content">
+          ${skills.map(s => `• ${escapeHtml(s)}`).join('<br>')}
+        </div>
+      </div>
+
+      <div class="resume-section">
+        <div class="resume-section-title">Certifications & Achievements</div>
+        <div class="resume-section-content">
+          ${escapeHtml(extras).replace(/\n/g, '<br>')}
+        </div>
+      </div>
+    `;
+  }
+
+  // Initialise preview on load
+  updateResumePreview();
+</script>
+</body>
+</html>

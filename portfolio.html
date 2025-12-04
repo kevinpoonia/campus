@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Personal Portfolio Websites Under ₹5,000 – CampusCareer Connect</title>
+  <meta name="description" content="Get a personal portfolio website built for placements, LORs and international applications. Responsive, SEO-optimised and HR-friendly, starting under ₹5,000." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="geo.region" content="IN" />
+  <meta name="geo.placename" content="India" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Personal Portfolio Website",
+    "provider": {
+      "@type": "Organization",
+      "name": "CampusCareer Connect"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "India"
+    },
+    "description": "Design and development of personal portfolio websites for students and professionals, optimised for placements and HR review."
+  }
+  </script>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <div class="nav-left">
+      <div class="logo-circle">CC</div>
+      <div>
+        <div class="brand-text-title">CampusCareer Connect</div>
+        <div class="brand-text-sub">Portfolio Sites • Internships • ATS Resumes</div>
+      </div>
+    </div>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="index.html">Home</a>
+      <a href="index.html#apply">Apply</a>
+      <a href="resume.html">ATS Resumes</a>
+      <a href="portfolio.html" class="active">Portfolio Websites</a>
+      <a href="blog.html">Blog</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn-outline" onclick="window.location.href='resume.html'">
+        Build ATS resume
+      </button>
+      <button class="btn" onclick="document.getElementById('portfolio-form').scrollIntoView({behavior:'smooth'})">
+        Get portfolio quote
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Page hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-inner">
+        <div class="badge">
+          <span class="badge-dot"></span>
+          Under ₹5,000 • Deployed for you • HR-ready
+        </div>
+        <h1>Personal Portfolio Websites Built for Placements & LORs</h1>
+        <p>
+          Turn your projects, internships and achievements into a clean, professional portfolio site recruiters actually read.
+          Fully responsive, SEO-optimised and connected to your ATS-friendly resume.
+        </p>
+        <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.75rem;">
+          <button class="btn" onclick="document.getElementById('portfolio-form').scrollIntoView({behavior:'smooth'})">
+            Request my portfolio site
+          </button>
+          <button class="btn-outline" onclick="document.getElementById('plans').scrollIntoView({behavior:'smooth'})">
+            View plans & features
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why portfolio -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Why portfolio matters</p>
+        <h2>More than a resume: your personal career homepage</h2>
+        <p>
+          A portfolio gives hiring managers context: what you build, how you think and how serious you are about your career.
+          We design your site specifically for campus placements, referrals and international applications.
+        </p>
+      </div>
+
+      <div class="portfolio-feature-grid">
+        <div class="portfolio-feature-card">
+          <h3>Made for recruiters</h3>
+          <p>
+            Clear headline, quick overview, and “contact / download resume” above the fold so HR doesn't have to search.
+          </p>
+        </div>
+        <div class="portfolio-feature-card">
+          <h3>Project-focused layout</h3>
+          <p>
+            Each project gets a separate section with tech stack, your role, problem solved and links to GitHub / live demo.
+          </p>
+        </div>
+        <div class="portfolio-feature-card">
+          <h3>SEO & Google search ready</h3>
+          <p>
+            On-page optimisation for queries like “your name + portfolio / developer / designer” so your site is easy to find.
+          </p>
+        </div>
+        <div class="portfolio-feature-card">
+          <h3>Mobile-first design</h3>
+          <p>
+            Looks great on phones, tablets and laptops so interviewers can quickly check your profile during calls.
+          </p>
+        </div>
+        <div class="portfolio-feature-card">
+          <h3>Integrated with resumes & LORs</h3>
+          <p>
+            We align your portfolio with your ATS-resume, LORs and internship experience from CampusCareer Connect.
+          </p>
+        </div>
+        <div class="portfolio-feature-card">
+          <h3>Simple to maintain</h3>
+          <p>
+            No complex dashboards. We structure things so you can request updates or easily edit key sections later.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plans -->
+  <section id="plans">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Portfolio plans</p>
+        <h2>Three simple plans under ₹5,000</h2>
+        <p>
+          Choose a plan, share your details and we’ll take care of design, development and deployment.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <article class="pricing-card">
+          <h3>Starter Portfolio</h3>
+          <div class="price-tag">₹1,999 <span>one-time</span></div>
+          <ul class="pricing-features">
+            <li>Single-page portfolio website</li>
+            <li>Sections: About, Skills, 3 Projects, Contact</li>
+            <li>Basic SEO & mobile responsive</li>
+            <li>Hosted on your own domain or subdomain</li>
+            <li>Delivery: 5–7 working days</li>
+          </ul>
+          <button class="btn-outline" type="button" onclick="selectPlan('Starter Portfolio')">
+            Choose Starter
+          </button>
+        </article>
+
+        <article class="pricing-card">
+          <h3>Standard Portfolio <span class="badge-popular">Most popular</span></h3>
+          <div class="price-tag">₹3,499 <span>one-time</span></div>
+          <ul class="pricing-features">
+            <li>Multi-section site with blogs / case studies</li>
+            <li>Sections: About, Skills, 6 Projects, Blog, Contact</li>
+            <li>Certificate & internship / LOR section</li>
+            <li>Improved SEO + Google Analytics-ready</li>
+            <li>Delivery: 7–10 working days</li>
+          </ul>
+          <button class="btn" type="button" onclick="selectPlan('Standard Portfolio')">
+            Choose Standard
+          </button>
+        </article>
+
+        <article class="pricing-card">
+          <h3>Pro Career Site</h3>
+          <div class="price-tag">₹4,999 <span>one-time</span></div>
+          <ul class="pricing-features">
+            <li>Advanced career site for global job search</li>
+            <li>Detailed project pages & testimonials</li>
+            <li>Blog, resources, and custom sections</li>
+            <li>Advanced SEO & structured data</li>
+            <li>Free minor edits for 30 days after launch</li>
+          </ul>
+          <button class="btn-outline" type="button" onclick="selectPlan('Pro Career Site')">
+            Choose Pro
+          </button>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Enquiry form -->
+  <section id="portfolio-form">
+    <div class="container">
+      <div class="two-column">
+        <div class="card">
+          <h3>Tell us what kind of portfolio you want</h3>
+          <p class="card-sub">
+            Share your basic details and we’ll contact you with final pricing, timelines and a simple content checklist
+            you can fill to get your site live quickly.
+          </p>
+
+          <form id="portfolioRequestForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pfName">Full name*</label>
+                <input type="text" id="pfName" name="pfName" required placeholder="e.g., Riya Verma" />
+              </div>
+              <div class="form-group">
+                <label for="pfEmail">Email*</label>
+                <input type="email" id="pfEmail" name="pfEmail" required placeholder="you@example.com" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pfPhone">Mobile number*</label>
+                <input type="tel" id="pfPhone" name="pfPhone" required placeholder="+91-XXXXXXXXXX" />
+              </div>
+              <div class="form-group">
+                <label for="pfCity">City*</label>
+                <input type="text" id="pfCity" name="pfCity" required placeholder="e.g., Bengaluru" />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="pfPlan">Preferred plan*</label>
+                <select id="pfPlan" name="pfPlan" required>
+                  <option value="">Select plan</option>
+                  <option>Starter Portfolio</option>
+                  <option>Standard Portfolio</option>
+                  <option>Pro Career Site</option>
+                  <option>Not sure, please guide me</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="pfRole">Target roles*</label>
+                <input type="text" id="pfRole" name="pfRole" required placeholder="e.g., Frontend Developer, Data Analyst" />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="pfLinks">Existing links (optional)</label>
+              <input type="url" id="pfLinks" name="pfLinks" placeholder="LinkedIn, GitHub, Behance, Dribbble, etc." />
+            </div>
+
+            <div class="form-group">
+              <label for="pfDetails">What should your site highlight the most?*</label>
+              <textarea id="pfDetails" name="pfDetails" required placeholder="Projects, internships, research, art, writing, startup work, etc."></textarea>
+            </div>
+
+            <div class="form-group">
+              <label>Additional preferences</label>
+              <div class="pill-row" id="pfOptions">
+                <button type="button" class="pill-option" data-value="dark_theme">Dark theme</button>
+                <button type="button" class="pill-option" data-value="light_theme">Light theme</button>
+                <button type="button" class="pill-option" data-value="blog_section">Blog / case studies</button>
+                <button type="button" class="pill-option" data-value="multiple_domains">Multiple role domains</button>
+                <button type="button" class="pill-option" data-value="whatsapp_button">WhatsApp contact button</button>
+              </div>
+              <input type="hidden" id="pfOptionsInput" name="pfOptions" />
+              <p class="helper-text">We use this to propose a design structure that matches your brand.</p>
+            </div>
+
+            <div class="form-group">
+              <label class="muted-badge">
+                <span>🔒</span>
+                Your portfolio request is stored in our secure database. We never sell your data.
+              </label>
+            </div>
+
+            <button type="submit" class="btn">Submit portfolio request</button>
+            <div id="pfStatus" class="status-msg" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+
+        <div class="card">
+          <h3>What happens after you submit?</h3>
+          <p class="card-sub">
+            We keep the process simple and transparent. No hidden costs, no aggressive upselling, just a clean portfolio
+            that supports your next opportunity.
+          </p>
+
+          <ol style="font-size:0.84rem;color:var(--text-muted);padding-left:1.1rem;">
+            <li style="margin-bottom:0.5rem;">
+              <strong>We review your request.</strong> Our team checks your target roles, skills and preferences.
+            </li>
+            <li style="margin-bottom:0.5rem;">
+              <strong>We send you a short checklist.</strong> You’ll get a simple Google Doc / form to fill basic content:
+              bio, projects, links and photos (optional).
+            </li>
+            <li style="margin-bottom:0.5rem;">
+              <strong>We design & share a preview.</strong> You’ll see your portfolio on a preview URL to suggest changes.
+            </li>
+            <li style="margin-bottom:0.5rem;">
+              <strong>We deploy & connect everything.</strong> Once approved, we deploy your site and link it with your
+              ATS resume and CampusCareer Connect profile.
+            </li>
+          </ol>
+
+          <div style="margin-top:1rem;">
+            <h4 style="font-size:0.9rem;margin-bottom:0.35rem;">Pro tips to get the most out of your portfolio</h4>
+            <ul style="font-size:0.8rem;color:var(--text-muted);padding-left:1.1rem;list-style:disc;">
+              <li>Keep only your strongest 3–6 projects; quality beats quantity.</li>
+              <li>Use the same name, email and phone across resume, LinkedIn and portfolio.</li>
+              <li>Link your portfolio in your CV, LinkedIn and email signature.</li>
+              <li>Update at least once every 6–12 months as you learn new skills.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="container">
+      <div class="section-header">
+        <p class="section-kicker">Portfolio FAQ</p>
+        <h2>Questions about personal portfolio websites</h2>
+        <p>Still confused? This might help.</p>
+      </div>
+
+      <div class="faq-grid">
+        <article class="faq-item">
+          <h3>Do I have to buy a domain and hosting?</h3>
+          <p>
+            Owning your own domain (like yourname.com) is ideal, but not mandatory. We can deploy on a free subdomain,
+            and you can connect your own domain later when you’re ready.
+          </p>
+        </article>
+        <article class="faq-item">
+          <h3>Can I update the site after launch?</h3>
+          <p>
+            Yes. For small updates (text changes, adding 1–2 projects), we can do it for you. For big redesigns,
+            we’ll share an updated quote. Pro plan includes 30 days of free minor edits.
+          </p>
+        </article>
+        <article class="faq-item">
+          <h3>Will my portfolio be visible on Google?</h3>
+          <p>
+            We set up basic SEO and structured data so your site can be indexed. How fast it appears depends on Google’s
+            indexing, but we follow good practices to make it easier.
+          </p>
+        </article>
+        <article class="faq-item">
+          <h3>What if I don’t have many projects?</h3>
+          <p>
+            We can highlight coursework, internship tasks, small freelance gigs, or even guided projects you build
+            with us during your internship / training period on CampusCareer Connect.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>© <span id="year"></span> CampusCareer Connect. Personal portfolio websites.</div>
+    <div>Designed for Indian students, global-ready for recruiters.</div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.48.0/dist/umd/supabase.min.js"></script>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // plan selection helper
+  function selectPlan(plan) {
+    const select = document.getElementById('pfPlan');
+    if (select) {
+      select.value = plan;
+      document.getElementById('portfolio-form').scrollIntoView({ behavior: 'smooth' });
+    }
+  }
+
+  // pill toggle
+  const pfPillContainer = document.getElementById('pfOptions');
+  const pfOptionsInput = document.getElementById('pfOptionsInput');
+
+  pfPillContainer.addEventListener('click', function (e) {
+    const pill = e.target.closest('.pill-option');
+    if (!pill) return;
+    pill.classList.toggle('active');
+    const selected = Array.from(pfPillContainer.querySelectorAll('.pill-option.active')).map(el => el.dataset.value);
+    pfOptionsInput.value = selected.join(',');
+  });
+
+  // Supabase init (same project as main site)
+  const SUPABASE_URL = 'https://YOUR_SUPABASE_URL.supabase.co'; // TODO: replace
+  const SUPABASE_ANON_KEY = 'YOUR_SUPABASE_ANON_KEY'; // TODO: replace
+  let supabaseClient = null;
+
+  if (window.supabase && SUPABASE_URL.startsWith('https')) {
+    try {
+      supabaseClient = window.supabase.createClient(SUPABASE_URL, SUPABASE_ANON_KEY);
+    } catch (err) {
+      console.warn('Supabase init error:', err);
+    }
+  }
+
+  const pfForm = document.getElementById('portfolioRequestForm');
+  const pfStatus = document.getElementById('pfStatus');
+
+  pfForm.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    pfStatus.textContent = 'Submitting your request...';
+    pfStatus.className = 'status-msg';
+
+    const data = {
+      full_name: pfForm.pfName.value.trim(),
+      email: pfForm.pfEmail.value.trim(),
+      phone: pfForm.pfPhone.value.trim(),
+      city: pfForm.pfCity.value.trim(),
+      plan: pfForm.pfPlan.value,
+      target_roles: pfForm.pfRole.value.trim(),
+      existing_links: pfForm.pfLinks.value.trim(),
+      highlight_details: pfForm.pfDetails.value.trim(),
+      preferences: pfOptionsInput.value,
+      timestamp: new Date().toISOString()
+    };
+
+    try {
+      if (supabaseClient) {
+        // table name: portfolio_requests
+        const { error } = await supabaseClient.from('portfolio_requests').insert([data]);
+        if (error) throw error;
+      } else {
+        const existing = JSON.parse(localStorage.getItem('ccc_portfolio_requests') || '[]');
+        existing.push(data);
+        localStorage.setItem('ccc_portfolio_requests', JSON.stringify(existing));
+      }
+
+      pfForm.reset();
+      pfOptionsInput.value = '';
+      pfPillContainer.querySelectorAll('.pill-option').forEach(p => p.classList.remove('active'));
+
+      pfStatus.textContent = '✅ Request submitted successfully. We will contact you with next steps.';
+      pfStatus.classList.add('status-success');
+    } catch (err) {
+      console.error(err);
+      pfStatus.textContent = '❌ Something went wrong while submitting. Please try again or contact us.';
+      pfStatus.classList.add('status-error');
+    }
+  });
+</script>
+</body>
+</html>
